@@ -1,0 +1,57 @@
+name: guardian_pulse
+description: GuardianPulse - Passive Safety System. 100% offline emergency alert app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Navigation
+  go_router: ^13.0.0
+
+  # Local Database (SQLite)
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # Shared Preferences
+  shared_preferences: ^2.2.3
+
+  # Sensors
+  sensors_plus: ^5.0.1
+
+  # Audio recording (covert recorder)
+  record: ^5.1.2
+
+  # SMS sending (offline alert)
+  telephony: ^0.2.0
+
+  # Location
+  geolocator: ^12.0.0
+
+  # BLE advertising (WitnessNet)
+  flutter_blue_plus: ^1.32.12
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # State management
+  provider: ^6.1.2
+
+  # Audio level monitoring
+  noise_meter: ^5.0.1
+
+  # Icons
+  flutter_svg: ^2.0.10+1
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
